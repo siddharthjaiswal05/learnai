@@ -1,4 +1,4 @@
-# ✦ LearnAI v2 — AI Study Platform with RAG
+# ✦ LearnAI v2: AI Study Platform with RAG
 
 > Adaptive AI quizzes + RAG-grounded learning from your own PDFs
 > Built with React, Node.js, Gemini API (free) + embeddings
